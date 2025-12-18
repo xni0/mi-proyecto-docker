@@ -1,0 +1,11 @@
+
+*.key
+*.pem
+.htpasswd
+
+
+.DS_Store
+Thumbs.db
+
+
+.docker/
